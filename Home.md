@@ -10,3 +10,15 @@ The Search Service takes a request and gathers data from every service and bring
 # How it works
 
 ![](https://media.discordapp.net/attachments/686602349652738048/687315661038420022/ServicesVer1.png)
+
+
+## See Others: 
+* [RMS - Meta](https://github.com/connell1912/rms-meta/wiki)
+* [RMS - UI](https://github.com/connell1912/rms-ui/wiki)
+* [RMS - Discovery - Service](https://github.com/connell1912/rms-discovery-service/wiki)
+* [RMS - Gateway - Service](https://github.com/connell1912/rms-gateway-service/wiki)
+* [RMS - Config - Service](https://github.com/connell1912/rms-config-service/wiki)
+* [RMS - Mail - Service](https://github.com/connell1912/rms-mail-service/wiki)
+* [RMS - Employee - Service](https://github.com/connell1912/rms-employee-service/wiki)
+* [RMS - Batch - Service](https://github.com/connell1912/rms-batch-service/wiki)
+* [RMS - Campus - Service](https://github.com/connell1912/rms-campus-service/wiki)
